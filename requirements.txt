@@ -1,0 +1,7 @@
+streamlit>=1.50
+# The saved model was created with scikit-learn 1.8.0; keep this version so it loads cleanly.
+scikit-learn==1.8.0
+pandas>=2.2
+numpy>=1.26
+joblib>=1.3
+altair>=5
